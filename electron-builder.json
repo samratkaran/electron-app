@@ -1,0 +1,20 @@
+{
+  "appId": "com.deskops.app",
+  "productName": "DeskOps",
+  "extraResources":["dist-electron/preload.cjs"],
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist-electron/**/*",
+    "dist-react/**/*",
+    "package.json"
+  ],
+  "mac": {
+    "target": ["dmg", "zip"],
+    "category": "public.app-category.utilities"
+  },
+  "win": {
+    "target": ["nsis"]
+  }
+}
